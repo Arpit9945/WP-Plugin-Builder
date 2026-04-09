@@ -9,76 +9,11 @@ import ToastContainer, { ToastData } from '@/components/Toast'
 const CodeEditor = dynamic(() => import('@/components/CodeEditor'), { ssr: false })
 const LivePreview = dynamic(() => import('@/components/LivePreview'), { ssr: false })
 
-const DEFAULT_HTML = `<div class="card">
-  <div class="card-icon">✨</div>
-  <h2>My Custom Widget</h2>
-  <p>Yeh widget Elementor mein use hoga!</p>
-  <button class="btn" onclick="handleClick()">Click Me</button>
-  <div class="counter" id="counter">0</div>
-</div>`
+const DEFAULT_HTML = ``
 
-const DEFAULT_CSS = `.card {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  border-radius: 16px;
-  padding: 40px;
-  text-align: center;
-  color: white;
-  font-family: system-ui, sans-serif;
-  max-width: 400px;
-  margin: 20px auto;
-  box-shadow: 0 20px 60px rgba(102,126,234,0.4);
-}
+const DEFAULT_CSS = ``
 
-.card-icon {
-  font-size: 48px;
-  margin-bottom: 16px;
-}
-
-.card h2 {
-  font-size: 24px;
-  font-weight: 700;
-  margin: 0 0 8px;
-}
-
-.card p {
-  opacity: 0.85;
-  margin: 0 0 24px;
-  font-size: 15px;
-}
-
-.btn {
-  background: white;
-  color: #764ba2;
-  border: none;
-  padding: 12px 28px;
-  border-radius: 50px;
-  font-weight: 700;
-  cursor: pointer;
-  font-size: 14px;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
-}
-
-.counter {
-  margin-top: 20px;
-  font-size: 48px;
-  font-weight: 900;
-  opacity: 0.9;
-}`
-
-const DEFAULT_JS = `let count = 0;
-
-function handleClick() {
-  count++;
-  document.getElementById('counter').textContent = count;
-}
-
-// Widget initialize hone par chale
-console.log('Widget loaded successfully!');`
+const DEFAULT_JS = ``
 
 export default function Home() {
   const [html, setHtml] = useState(DEFAULT_HTML)
